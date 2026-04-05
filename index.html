@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>EMAN ABU MAHFOUTH - BTEC.IT</title>
+
+<style>
+:root{
+  --bg1:#1e2a78;
+  --bg2:#5aa9e6;
+  --card:rgba(255,255,255,0.05);
+  --accent:#00e0ff;
+  --text:#ffffff;
+  --muted:#cbd5e1;
+  --radius:18px;
+}
+
+*{box-sizing:border-box}
+
+body{
+  margin:0;
+  font-family:"Cairo", sans-serif;
+  background: linear-gradient(180deg, var(--bg1), var(--bg2));
+  color:var(--text);
+  padding:30px;
+}
+
+.wrap{max-width:1100px;margin:auto;}
+
+/* 🔥 مربع التعريف */
+.hero{
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(12px);
+  border-radius:20px;
+  padding:30px;
+  text-align:center;
+  margin-bottom:30px;
+  box-shadow:0 10px 40px rgba(0,0,0,0.4);
+  border:1px solid rgba(255,255,255,0.1);
+}
+
+.hero h1{
+  margin:0;
+  font-size:30px;
+}
+
+.hero p{
+  margin-top:15px;
+  color:var(--muted);
+  font-size:15px;
+  line-height:1.9;
+}
+
+/* 🔥 الشبكة */
+.grid{
+  display:grid;
+  gap:20px;
+  grid-template-columns: repeat(auto-fill,minmax(230px,1fr));
+}
+
+/* 🔥 الكروت */
+.card{
+  background: var(--card);
+  border-radius:var(--radius);
+  padding:15px;
+  backdrop-filter: blur(10px);
+  border:1px solid rgba(255,255,255,0.08);
+  transition:.3s;
+  overflow:hidden;
+  text-decoration:none;
+  color:white;
+}
+
+.card:hover{
+  transform: translateY(-10px) scale(1.03);
+  box-shadow:0 20px 50px rgba(0,224,255,0.25);
+}
+
+/* الصور */
+.img-wrap{
+  height:150px;
+  border-radius:14px;
+  overflow:hidden;
+}
+
+.img-wrap img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  transition:.5s;
+}
+
+.card:hover img{
+  transform:scale(1.1);
+}
+
+/* النص */
+.title{
+  font-size:17px;
+  font-weight:bold;
+  margin-top:12px;
+}
+
+.desc{
+  font-size:13px;
+  color:var(--muted);
+  margin-top:8px;
+}
+
+/* زر */
+.link-btn{
+  display:block;
+  text-align:center;
+  margin-top:12px;
+  padding:10px;
+  border-radius:10px;
+  background:linear-gradient(45deg,var(--accent),#00ffa6);
+  color:#000;
+  font-weight:bold;
+}
+
+/* موبايل */
+@media(max-width:500px){
+  .hero h1{font-size:22px;}
+}
+</style>
+</head>
+
+<body>
+
+<div class="wrap">
+
+  <!-- 🔥 مربع النص -->
+  <div class="hero">
+    <h1>EMAN ABU MAHFOUTH</h1>
+    <p>
+   مدرسة الخالدية الثانوية للبنات   مديرية البادية الشمالية الغربية <br>
+    أنا طالبة في تخصص تكنولوجيا المعلومات (IT BTEC)، وقد عملت خلال فترة دراستي على تطوير مهاراتي بشكل عملي ومتميز في عدة مجالات داخل هذا التخصص.<br><br>
+
+    خلال مسيرتي، قمت بتصميم وتطوير عدد من المواقع الإلكترونية والتطبيقات، مما ساعدني على فهم أساسيات البرمجة والتصميم وتحليل متطلبات المستخدم بشكل فعّال.<br>
+    كما خضت تجارب مميزة في مجال الذكاء الاصطناعي، حيث تعلمت كيفية تطبيق بعض المفاهيم الحديثة، بالإضافة إلى العمل على المنصات الذكية.<br><br>
+
+    كما اكتسبت خبرة في التعامل مع لوحات الأردوينو (Arduino)، حيث قمت بتشغيلها وتنفيذ بعض المشاريع التطبيقية التي تعتمد على البرمجة والتوصيل الإلكتروني، مما عزز مهاراتي في التفكير المنطقي والربط بين البرمجيات والأجهزة.<br><br>
+
+    حرصت أيضاً على تطوير نفسي من خلال المشاركة في دورات تدريبية متخصصة، من أبرزها دورات شركة  وشهادة أمة الابتكار  وشهادة مليون خبير بالذكاء الاصطناعي Cisco، والتي ساهمت في تعزيز معرفتي في مجالات الشبكات والأمن السيبراني.<br>
+    وقد اجتزت الاختبارات المرتبطة بهذه الدورات بنجاح، مما يعكس مدى التزامي وجديتي في التعلم.<br><br>
+    وشاركت ايضا في برمجة تطبيق Smart child care ولقد قمت بعمل شات بوت خاص بالتطبيق
+
+    وبفضل جهودي المستمرة، حصلت على عدد من شهادات التقدير التي تعكس تميزي الأكاديمي ومشاركتي الفعالة في الأنشطة التعليمية.<br><br>
+
+    أسعى دائماً إلى تطوير مهاراتي ومواكبة كل ما هو جديد في مجال تكنولوجيا المعلومات، وأطمح إلى توظيف هذه المهارات في المستقبل لتحقيق إنجازات أكبر والمساهمة في تطوير المجتمع التقني.
+    </p>
+  </div>
+
+  <!-- 🔥 المشاريع -->
+  <div class="grid">
+
+    <a class="card" href="https://misk-alquran9.netlify.app/adhkar" target="_blank">
+      <div class="img-wrap"><img src="مسبحة الكترونية.png"></div>
+      <div class="title">مسبحة الكترونية</div>
+      <div class="desc">مسبحة + مصحف صوتي</div>
+      <span class="link-btn">فتح</span>
+    </a>
+
+    <a class="card" href="https://eman98856.github.io/em9/" target="_blank">
+      <div class="img-wrap"><img src="الذكاء الحسابي.png"></div>
+      <div class="title">الذكاء الحسابي</div>
+      <div class="desc">لعبة رياضيات ممتعة</div>
+      <span class="link-btn">فتح</span>
+    </a>
+
+    <a class="card" href="https://eman98856.github.io/eman.abu.mahfouth09/" target="_blank">
+      <div class="img-wrap"><img src="صورة موقع الالة الحاسبة.png"></div>
+      <div class="title">حساب المعدل</div>
+      <div class="desc">حاسبة توجيهي</div>
+      <span class="link-btn">فتح</span>
+    </a>
+
+    <a class="card" href="https://eme09malioon.netlify.app/" target="_blank">
+      <div class="img-wrap"><img src="من سيربح المليون.png"></div>
+      <div class="title">من سيربح المليون</div>
+      <div class="desc">لعبة تفاعلية</div>
+      <span class="link-btn">فتح</span>
+    </a>
+
+    <a class="card" href="https://eman98856.github.io/eman97/" target="_blank">
+      <div class="img-wrap"><img src="شهادات بيتك.png"></div>
+      <div class="title">توليد شهادات BTEC</div>
+      <div class="desc">احسب نتيجتك</div>
+      <span class="link-btn">فتح</span>
+    </a>
+    <a class="card" href="https://eman98856.github.io/-loving-homes-2/packages.html" target="_blank">
+      <div class="img-wrap"><img src="لوفنج هومز.png"></div>
+      <div class="title">منتجع للحيوانات</div>
+
+      <span class="link-btn">فتح</span>
+    </a>
+     <a class="card" href="https://eman98856.github.io/EMAN-BTEC.AI./" target="_blank">
+      <div class="img-wrap"><img src="لقطة الشاشة 2026-04-05 205056.png"></div>
+      <div class="title">EMAN BTEC.AI
+</div>
+
+      <span class="link-btn">فتح</span>
+    </a>
+     </a>
+     <a class="card" href="https://eman98856.github.io/Techino_ArduinoLabs/lessons.html" target="_blank">
+      <div class="img-wrap"><img src="منصة تعليم الاردوينو.png"></div>
+      <div class="title">منصة تعليم الاردوينو
+</div>
+
+      <span class="link-btn">فتح</span>
+    </a>
+
+  </div>
+
+</div>
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>شهاداتي</title>
+
+<style>
+:root{
+  --bg1:#1e2a78;
+  --bg2:#5aa9e6;
+  --card:rgba(255,255,255,0.05);
+  --accent:#00e0ff;
+  --text:#fff;
+  --radius:18px;
+}
+
+body{
+  margin:0;
+  font-family:"Cairo", sans-serif;
+  background: linear-gradient(180deg, var(--bg1), var(--bg2));
+  color:var(--text);
+  padding:30px;
+}
+
+.wrap{max-width:1100px;margin:auto;}
+
+h1{
+  text-align:center;
+  margin-bottom:30px;
+  font-size:28px;
+}
+
+/* الشبكة */
+.grid{
+  display:grid;
+  gap:20px;
+  grid-template-columns: repeat(auto-fill,minmax(220px,1fr));
+}
+
+/* الكرت */
+.card{
+  background:var(--card);
+  border-radius:var(--radius);
+  padding:10px;
+  backdrop-filter: blur(10px);
+  transition:.3s;
+  text-align:center;
+}
+
+.card:hover{
+  transform: translateY(-8px);
+  box-shadow:0 15px 40px rgba(0,224,255,0.3);
+}
+
+/* الصورة */
+.img-wrap{
+  height:170px;
+  border-radius:12px;
+  overflow:hidden;
+}
+
+.img-wrap img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+
+/* زر */
+.open-btn{
+  margin-top:10px;
+  display:inline-block;
+  padding:8px 14px;
+  border-radius:10px;
+  background:linear-gradient(45deg,var(--accent),#00ffa6);
+  color:#000;
+  font-weight:bold;
+  cursor:pointer;
+}
+
+/* عرض الصورة */
+.modal{
+  display:none;
+  position:fixed;
+  inset:0;
+  background:rgba(0,0,0,0.85);
+  justify-content:center;
+  align-items:center;
+  z-index:999;
+}
+
+.modal img{
+  max-width:90%;
+  max-height:90%;
+  border-radius:12px;
+}
+
+.modal.active{
+  display:flex;
+}
+</style>
+</head>
+
+<body>
+
+<div class="wrap">
+
+<h1>📜 شهاداتي</h1>
+
+<div class="grid">
+
+  <div class="card">
+    <div class="img-wrap">
+      <img src="مقدمة الامن السيبراني.png">
+    </div>
+    <div class="open-btn" onclick="openImage('مقدمة الامن السيبراني.png')">فتح</div>
+  </div>
+
+  <div class="card">
+    <div class="img-wrap">
+      <img src="شهادة عنونة الشبكات.png">
+    </div>
+    <div class="open-btn" onclick="openImage('شهادة عنونة الشبكات.png')">فتح</div>
+  </div>
+
+  <div class="card">
+    <div class="img-wrap">
+      <img src="شهادة اساسيات .png">
+    </div>
+    <div class="open-btn" onclick="openImage('شهادة اساسيات .png')">فتح</div>
+  </div>
+  <div class="card">
+    <div class="img-wrap">
+      <img src="شهادة امة الابتكار.jfif">
+    </div>
+    <div class="open-btn" onclick="openImage('شهادة امة الابتكار.jfif')">فتح</div>
+  </div>
+  <div class="card">
+    <div class="img-wrap">
+      <img src="شهادة مليون خبير بالذكاء الاصطناعي.jfif">
+    </div>
+    <div class="open-btn" onclick="openImage('شهادة مليون خبير بالذكاء الاصطناعي.jfif')">فتح</div>
+  </div>
+  <p>
+    <h2>
+    مديرة المدرسة:سميرة الخالدي<br>
+    المهندسة: حياة الحربي<br>
+    الطالبة إيمان احمد عويضة ابومحفوظ<br>
+</h2>
+  </p>
+
+</div>
+
+</div>
+
+<!-- نافذة عرض الصورة -->
+<div class="modal" id="modal" onclick="closeImage()">
+  <img id="modalImg">
+</div>
+
+<script>
+function openImage(src){
+  document.getElementById("modal").classList.add("active");
+  document.getElementById("modalImg").src = src;
+}
+
+function closeImage(){
+  document.getElementById("modal").classList.remove("active");
+}
+</script>
+
+</body>
+</html>
+</body>
+</html>
